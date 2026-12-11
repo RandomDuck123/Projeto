@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minha Página Pessoal</title>
+
+  <!-- daisyUI v5 + Temas prontos + Tailwind CSS v4 -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-base-200 text-base-content p-4 md:p-8">
+
+  <!-- CONTAINER PRINCIPAL CENTRALIZADO -->
+  <main class="max-w-3xl mx-auto flex flex-col gap-6">
+
+    <!-- 1. CABEÇALHO -->
+    <header class="card bg-base-100 shadow-lg p-6">
+      <div class="flex flex-col sm:flex-row items-center gap-5">
+
+        <!-- Avatar -->
+        <div class="w-20 h-20 mask mask-squircle">
+          <img src="https://i.pinimg.com/736x/e0/99/70/e09970df2de93fbdab1b14a97615eca2.jpg" alt="Avatar" class="w-full h-full object-cover" />
+        </div>
+
+        <!-- Nome e descrição curta -->
+        <div class="flex-1 text-center sm:text-left">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+            <h1 class="text-2xl md:text-3xl font-bold">Nathan Roberto Pereira Brito</h1>
+            <span class="badge badge-info font-semibold">Estudante de Programação/Desenvolvedor iniciante</span>
+          </div>
+          <p class="text-sm opacity-75 mt-1">
+            Tenho 14 anos, gosto de jogos e de programação e esse é meu primeiro projeto de página pessoal 😁👌
+          </p>
+        </div>
+
+        <!-- Botões interativos com efeito de expansão -->
+ <!-- Botões interativos com efeito de expansão -->
+        <div class="flex flex-wrap justify-center gap-2">
+          <button id="btn-curtir" class="btn btn-secondary btn-sm transition-transform duration-200 hover:scale-110 active:scale-95">
+            👍 Likes (<span id="contador">0</span>)
+          </button>
+          <button id="btn-tema" class="btn btn-outline btn-sm transition-transform duration-200 hover:scale-110 active:scale-95">
+            🎨 Tema: dark
+          </button>
+        </div>
+
+        <!-- ÁUDIOS MANTIDOS AQUI -->
+        <audio id="som-like" src="minecraft_click.mp3" preload="auto"></audio>
+        <audio id="som-tema" src="is-this-a-ender-pearl.mp3" preload="auto"></audio>
+
+      </div>
+    </header>
+
+    <!-- 2. SOBRE MIM -->
+    <section class="card bg-base-100 shadow-md p-6 gap-4">
+      <h2 class="text-xl font-bold">Sobre Mim</h2>
+      <p class="leading-relaxed opacity-85">
+        Eu comecei a estudar programação recentemente e estou aprendendo HTML, CSS e JavaScript. Gosto de criar pequenos projetos e explorar novas tecnologias. Já evolui bastante desde que comecei, e estou animado para continuar aprendendo e melhorando minhas habilidades. Além disso, sou apaixonado por jogos e adoro passar meu tempo usando o Roblox Studio para criar meus próprios projetos.
+      </p>
+
+      <!-- Etiquetas (badges) -->
+      <div class="flex flex-wrap gap-2">
+        <span class="badge badge-primary">HTML</span>
+        <span class="badge badge-secondary">Tailwind CSS</span>
+        <span class="badge badge-accent">JavaScript</span>
+        <span class="badge badge-outline">Roblox Studio (Luau)</span>
+      </div>
+    </section>
+
+    <!-- 3. MEUS INTERESSES E PROJETOS -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+      <article class="card bg-base-100 shadow-md p-5 gap-2">
+        <span class="text-3xl">💻</span>
+        <h3 class="text-lg font-bold">Meus Projetos</h3>
+        <p class="text-sm opacity-75">
+          Criei projetos como:
+          Chatbot,
+          Sistema de semáforo funcional,
+          Sites com HTML e CSS, Tailwind CSS e JavaScript para torná-los mais bonitos, funcionais e imersivos,
+          Conceitos básicos de robótica e inteligência artificial,
+          Sites com Python,
+          Conceitos básicos e avançados de programação,
+          Sistema de RPG e cartão de batalha e estatísticas,
+          O próprio site que você está vendo agora 😅
+          E muito mais projetos que ainda estou criando e aprendendo a criar 😎
+        </p>
+      </article>
+
+      <article class="card bg-base-100 shadow-md p-5 gap-2">
+        <span class="text-3xl">🎮</span>
+        <h3 class="text-lg font-bold">Hobbies</h3>
+        <p class="text-sm opacity-75">
+          Bom, gosto de jogar, principalmente Roblox, criar projetos no Roblox Studio, dormir e ver vídeos no YouTube 😀
+        </p>
+      </article>
+
+      <article class="card bg-base-100 shadow-md p-5 gap-2">
+        <span class="text-3xl">🎯</span>
+        <h3 class="text-lg font-bold">Objetivos</h3>
+        <p class="text-sm opacity-75">
+          Meu objetivo é dominar a programação e criar projetos cada vez mais complexos e interessantes, poder criar jogos e sites cada vez mais bonitos e funcionais e também dominar a robótica e a inteligência artificial podendo usá-las para criar projetos incríveis 😎
+        </p>
+      </article>
+
+    </section>
+
+    <!-- 4. MEUS LINKS E RODAPÉ -->
+    <footer class="card bg-base-100 shadow-md p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex flex-wrap justify-center gap-2">
+        <a href="https://github.com/RandomDuck123" class="btn btn-primary btn-sm">GitHub</a>
+        <a href="https://www.youtube.com/@FakestasticOficial" class="btn btn-neutral btn-sm">YouTube</a>
+        <a href="https://www.roblox.com/pt/users/3009660731/profile" class="btn btn-secondary btn-sm">Roblox</a>
+        <a href="https://www.instagram.com/nat_idk_zzz/" class="btn btn-accent btn-sm">Instagram</a>
+        <a href="https://www.tiktok.com/@nat_idk_zzz" class="btn btn-info btn-sm">TikTok</a>
+      </div>
+      <p class="text-xs opacity-60">Feito por Nathan Roberto Pereira Brito 2026</p>
+    </footer>
+
+  </main>
+
+  <!-- 5. JAVASCRIPT -->
+  <script>
+    // FUNÇÃO 1: aumentar as curtidas, tocar som do Minecraft e mostrar no #contador
+    let curtidas = 0;
+
+    function curtir() {
+      curtidas++;
+      document.getElementById("contador").textContent = curtidas;
+
+      const somLike = document.getElementById("som-like");
+      somLike.currentTime = 0;
+      somLike.play();
+    }
+
+    // FUNÇÃO 2: ciclar os temas e tocar som do Deltarune
+    const temas = ["dark", "light", "cupcake", "synthwave", "retro", "cyberpunk", "valentine", "halloween", "garden", "forest", "aqua", "lofi", "pastel", "fantasy", "wireframe", "black", "luxury", "dracula", "cmyk", "autumn", "business", "acid", "lemonade", "night", "coffee", "winter", "bumblebee", "emerald"];
+    let indice = 0;
+
+    function trocarTema() {
+      indice++;
+
+      if (indice >= temas.length) {
+        indice = 0;
+      }
+
+      const temaAtual = temas[indice];
+
+      document.documentElement.setAttribute("data-theme", temaAtual);
+      document.getElementById("btn-tema").textContent = `🎨 Tema: ${temaAtual}`;
+
+      const somTema = document.getElementById("som-tema");
+      somTema.currentTime = 0;
+      somTema.play().catch(erro => {
+        console.error("Erro ao tocar o som do tema:", erro);
+      });
+    }
+
+    // Eventos de clique completos
+    document.getElementById("btn-curtir").addEventListener("click", curtir);
+    document.getElementById("btn-tema").addEventListener("click", trocarTema);
+  </script>
+
+</body>
+</html>
